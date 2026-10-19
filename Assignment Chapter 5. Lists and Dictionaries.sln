@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37502.11 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Assignment Chapter 5. Lists and Dictionaries", "Assignment Chapter 5. Lists and Dictionaries\Assignment Chapter 5. Lists and Dictionaries.pyproj", "{9EB4D5AE-FD6E-423C-B19D-F6A18941DDA7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9EB4D5AE-FD6E-423C-B19D-F6A18941DDA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9EB4D5AE-FD6E-423C-B19D-F6A18941DDA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8660D59D-A28E-4BD8-82A7-4467F2E2E298}
+	EndGlobalSection
+EndGlobal
